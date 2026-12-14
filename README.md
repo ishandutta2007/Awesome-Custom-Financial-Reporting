@@ -1,46 +1,52 @@
-# Awesome-Custom-Financial-Reporting
+<div align="center">
 
-## Top Custom Financial Reporting Ecosystem
+![Awesome Custom Financial Reporting Banner](assets/banner.svg)
 
+# 📊 Awesome Custom Financial Reporting
 
+**Curated List of Top Custom Financial Reporting SaaS Platforms & Open-Source GitHub Projects**
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+*Focused on Custom Financial Statements (P&L, Balance Sheet, Cash Flow), Multi-Entity Consolidation, Semantic BI Metrics, FP&A Variance Reporting & Self-Hosted Financial Analytics*
 
-*Focused on Custom Financial Statements (P&L, Balance Sheet, Cash Flow), Multi-Entity Consolidation, Semantic BI Metrics, FP&A Variance Reporting & Self-Hosted Financial Analytics*  
+<p>
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/Last%20Updated-December%202026-blue?style=flat-square" alt="Last Updated" />
+  <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square" alt="PRs Welcome" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Last updated: December 2026**
+</div>
 
+---
 
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Custom Financial Reporting**, **FP&A (Financial Planning & Analysis)**, and **Enterprise Business Intelligence (BI)**. These tools connect to accounting ledgers, ERPs, and cloud data warehouses to build custom Profit & Loss (P&L) statements, Balance Sheets, Cash Flow waterfalls, multi-currency consolidations, executive KPI scorecards, and interactive financial dashboards.
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Custom Financial Reporting**. These tools connect to accounting ledgers, ERPs, and cloud data warehouses to build custom Profit & Loss statements, Balance Sheets, Cash Flow waterfalls, multi-currency consolidations, executive KPI scorecards, and interactive financial dashboards.
-
-
-
-**Examples** include Xero Custom Reports, Fathom, Spotlight Reporting, Syft Analytics, Reach Reporting, Datarails, Cube, Microsoft Power BI, Tableau, and Google Looker (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for enterprise open-source BI & financial dashboards (`Apache Superset`, `Metabase`, `Lightdash`, `Redash`, `Grafana`), open-source ERP & ledger financial reporting engines (`ERPNext`, `Odoo`, `Akaunting`, `Bigcapital`, `GnuCash`), code-first & plain-text financial reporting (`Evidence`, `Beancount & Fava`, `hledger`, `marimo`), and semantic metric layers (`Cube Core`, `dbt`) — ideal for CFOs, controllers, FP&A analysts, and FinTech builders creating transparent, sovereign financial reporting stacks.
-
-
+**Open-source emphasis**: This list highlights major active projects for enterprise open-source BI & financial dashboards (`Grafana`, `Apache Superset`, `Metabase`, `Redash`, `Lightdash`), open-source ERP & ledger financial reporting engines (`Odoo`, `ERPNext`, `Akaunting`, `Bigcapital`, `GnuCash`), code-first & plain-text financial reporting (`Evidence`, `Beancount`, `hledger`, `marimo`), and semantic metric layers (`Cube Core`, `dbt`, `DuckDB`) — ideal for CFOs, controllers, FP&A analysts, and FinTech builders creating transparent, sovereign financial reporting stacks.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-## Table of Contents
+- [🌐 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+---
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 🌐 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global **Financial Reporting and FP&A software market** is valued at approximately **$16.7B+ for financial reporting** and **$4.6B–$4.9B for FP&A** (2025–2026), growing at a **9%–16% CAGR** driven by real-time cloud consolidation, multi-entity compliance, and AI-assisted variance analysis. Market structure is **hybrid**: **concentrated at the enterprise tier** among mega-vendors (Alphabet/Looker, Microsoft Power BI, Salesforce/Tableau, Oracle, SAP), while **moderately to highly fragmented at the mid-market and SMB layers** where specialized Excel-native FP&A tools (Datarails, Cube) and advisory reporting suites (Fathom, Spotlight Reporting, Reach Reporting) compete across distinct workflow niches rather than a winner-take-all dynamic.
 
-- [Disclaimer](#disclaimer)
+---
 
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,144 +61,110 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Spotlight Reporting](https://spotlightreporting.com)** | Multi-entity financial reporting, consolidation, and forecasting suite built for CFOs, accounting firms, and multi-branch organizations. | **$75/mo** (Business, 1 org); $329/mo (Advisor Basic, 10 orgs) | **14-day free trial** (full reporting/forecasting access, no credit card required) | **~$10.7M** est. annual revenue |
 | **[Reach Reporting](https://reachreporting.com)** | Visual financial reporting and automated dashboard builder featuring live ledger metrics, custom formula rows, and white-labeled client management reports. | **$149/mo** (1 connection); $290/mo (10 connections) | **Free plan** (basic limits) + **30-day free trial** (no credit card required) | **~$2.1M** est. annual revenue |
 
+---
 
+## 🔓 Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub Stars (descending). Click any star badge to view the repository's stargazers.*
 
-
-
-- **[Apache Superset](https://github.com)**  
-
-  Enterprise-ready open-source BI and data exploration platform featuring pivot tables, waterfall charts, SQL Lab, and semantic layers for custom CFO financial dashboards.
-
-
-
-- **[Metabase](https://github.com)**  
-
-  Self-service open-source business intelligence workspace enabling finance teams to build custom P&L pivot tables, drill-through ledger views, and scheduled Slack/email digests.
-
-
-
-- **[Lightdash](https://github.com)**  
-
-  Open-source Looker alternative built natively on dbt, allowing finance and data teams to define governed financial metrics in YAML and build self-service reports.
-
-
-
-- **[Evidence](https://github.com)**  
-
-  Code-driven, Git-versioned analytical reporting framework combining SQL queries and Markdown components to generate clean, board-ready financial reports and executive packets.
-
-
-
-- **[Cube (Cube Core)](https://github.com)**  
-
-  Open-source universal semantic layer and metrics API sitting atop cloud warehouses and accounting databases to serve governed financial metrics to BI tools and spreadsheets.
-
-
-
-- **[ERPNext (Frappe Financial Reporting)](https://github.com)**  
-
-  Full-featured open-source ERP featuring a customizable Financial Report Builder (`Account Tree`, `Script Reports`, `Query Reports`), multi-company consolidation, and budget-vs-actuals.
-
-
-
-- **[Odoo (Accounting & Dynamic Financial Reports)](https://github.com)**  
-
-  Modular open-source business suite offering configurable Balance Sheet, P&L, Cash Flow, and Executive Summary builders with custom formula lines and drill-down ledger audits.
-
-
-
-- **[Akaunting](https://github.com)**  
-
-  Free, open-source online accounting software supporting customizable income/expense summaries, tax reports, multi-currency financial statements, and double-entry reporting.
-
-
-
-- **[Bigcapital](https://github.com)**  
-
-  Modern open-source core accounting and financial reporting platform delivering real-time Profit & Loss, Balance Sheet, Trial Balance, and Cash Flow statement builders.
-
-
-
-- **[Beancount & Fava](https://github.com)**  
-
-  Plain-text, Git-versioned double-entry accounting engine paired with Fava's interactive web reporting interface for customizable income statements, balance sheets, and BQL queries.
-
-
-
-- **[hledger](https://github.com)**  
-
-  Fast, cross-platform plain-text accounting tool generating multi-period Balance Sheets, Income Statements, Cash Flow reports, and budget variance tables in terminal, web, or JSON/CSV.
-
-
-
-- **[Grist](https://github.com)**  
-
-  Modern open-source relational spreadsheet-database hybrid with native Python formulas—ideal for building multi-dimensional FP&A models, variance schedules, and custom financial reports.
-
-
-
-- **[Redash](https://github.com)**  
-
-  Open-source SQL query and visualization workspace enabling finance analysts to query accounting warehouses, build cohort/margin charts, and schedule automated report alerts.
-
-
-
-- **[Grafana](https://github.com)**  
-
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Real-time observability and operational metrics platform frequently paired with SQL/ClickHouse backends for live MRR/ARR, cash burn, and unit-economics monitoring.
 
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+  Enterprise-ready open-source BI and data exploration platform featuring pivot tables, waterfall charts, SQL Lab, and semantic layers for custom CFO financial dashboards.
 
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+  Open-source no-code relational database workspace for organizing departmental budgets, chart-of-accounts mappings, and custom management KPI scorecards.
 
-- **[GnuCash](https://github.com)**  
+- **[Odoo (Accounting & Dynamic Financial Reports)](https://github.com/odoo/odoo)** [![GitHub Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  Modular open-source business suite offering configurable Balance Sheet, P&L, Cash Flow, and Executive Summary builders with custom formula lines and drill-down ledger audits.
 
-  Mature open-source double-entry accounting suite featuring customizable Guile/Scheme financial reports, multi-currency consolidation, and scheduled budget variance statements.
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+  Self-service open-source business intelligence workspace enabling finance teams to build custom P&L pivot tables, drill-through ledger views, and scheduled Slack/email digests.
 
+- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+  Ultra-fast in-process SQL OLAP engine for financial analytics across exported ERP CSV/Parquet trial balances without heavy warehouse infrastructure.
 
+- **[ERPNext (Frappe Financial Reporting)](https://github.com/frappe/erpnext)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Full-featured open-source ERP featuring a customizable Financial Report Builder (`Account Tree`, `Script Reports`, `Query Reports`), multi-company consolidation, and budget-vs-actuals.
 
-- **[JasperReports Library](https://github.com)**  
+- **[Redash](https://github.com/getredash/redash)** [![GitHub Stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers)  
+  Open-source SQL query and visualization workspace enabling finance analysts to query accounting warehouses, build cohort/margin charts, and schedule automated report alerts.
 
-  Battle-tested open-source Java reporting engine for generating pixel-perfect, paginated PDF/Excel statutory financial statements and regulatory filings.
-
-
-
-- **[marimo](https://github.com)**  
-
+- **[marimo](https://github.com/marimo-team/marimo)** [![GitHub Stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
   Reactive, reproducible Python computational notebook stored as pure `.py` files—ideal for interactive board financial models, sensitivity tables, and cash-flow simulations.
 
+- **[Cube (Cube Core)](https://github.com/cube-js/cube)** [![GitHub Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+  Open-source universal semantic layer and metrics API sitting atop cloud warehouses and accounting databases to serve governed financial metrics to BI tools and spreadsheets.
 
+- **[dbt (Data Build Tool)](https://github.com/dbt-labs/dbt-core)** [![GitHub Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+  SQL-first transformation framework for converting raw ERP general ledger entries into clean, tested Chart of Accounts reporting marts and multi-entity consolidations.
 
-- **[NocoDB](https://github.com)** & **[Baserow](https://github.com)**  
+- **[Gotenberg](https://github.com/gotenberg/gotenberg)** [![GitHub Stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers)  
+  Developer-friendly Docker-powered API for converting HTML/Markdown financial statement templates into polished PDF board packs.
 
-  Open-source no-code relational database workspaces for organizing departmental budgets, chart-of-accounts mappings, and custom management KPI scorecards.
+- **[Grist](https://github.com/gristlabs/grist-core)** [![GitHub Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+  Modern open-source relational spreadsheet-database hybrid with native Python formulas—ideal for building multi-dimensional FP&A models, variance schedules, and custom financial reports.
 
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  Free, open-source online accounting software supporting customizable income/expense summaries, tax reports, multi-currency financial statements, and double-entry reporting.
 
+- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+  Code-driven, Git-versioned analytical reporting framework combining SQL queries and Markdown components to generate clean, board-ready financial reports and executive packets.
 
-### Additional Strong Open-Source Options
+- **[Baserow](https://github.com/baserow/baserow)** [![GitHub Stars](https://img.shields.io/github/stars/baserow/baserow?style=social&color=white)](https://github.com/baserow/baserow/stargazers)  
+  Open-source no-code database platform for managing departmental budgets, expense approvals, and custom finance operations dashboards.
 
+- **[Beancount & Fava](https://github.com/beancount/beancount)** [![GitHub Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+  Plain-text, Git-versioned double-entry accounting engine paired with Fava's interactive web reporting interface for customizable income statements, balance sheets, and BQL queries.
 
+- **[Lightdash](https://github.com/lightdash/lightdash)** [![GitHub Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
+  Open-source Looker alternative built natively on dbt, allowing finance and data teams to define governed financial metrics in YAML and build self-service reports.
 
-- **[dbt (Data Build Tool)](https://github.com)** for transforming raw ERP general ledger entries into clean, tested Chart of Accounts reporting marts and multi-entity consolidations.
+- **[hledger](https://github.com/simonmichael/hledger)** [![GitHub Stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
+  Fast, cross-platform plain-text accounting tool generating multi-period Balance Sheets, Income Statements, Cash Flow reports, and budget variance tables in terminal, web, or JSON/CSV.
 
-- **[DuckDB](https://github.com)** for ultra-fast in-process SQL financial analytics across exported ERP CSV/Parquet trial balances without heavy warehouse infrastructure.
+- **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub Stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
+  Mature open-source double-entry accounting suite featuring customizable Guile/Scheme financial reports, multi-currency consolidation, and scheduled budget variance statements.
 
-- **[Carbone](https://github.com)** and **[Gotenberg](https://github.com)** for converting JSON/HTML financial statement templates into polished PDF board packs.
+- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+  Modern open-source core accounting and financial reporting platform delivering real-time Profit & Loss, Balance Sheet, Trial Balance, and Cash Flow statement builders.
 
-- **[n8n](https://github.com)** for automating monthly close report generation, variance threshold alerts, and scheduled PDF/Excel distribution to stakeholders.
+- **[Carbone](https://github.com/carboneio/carbone)** [![GitHub Stars](https://img.shields.io/github/stars/carboneio/carbone?style=social&color=white)](https://github.com/carboneio/carbone/stargazers)  
+  High-performance open-source document generator converting JSON financial data into custom PDF, DOCX, and XLSX board packs and statutory statements.
 
-- Many community **ERP + dbt + Superset** financial consolidation templates for multi-currency FX translation and intercompany eliminations.
+- **[JasperReports Library](https://github.com/TIBCOSoftware/jasperreports)** [![GitHub Stars](https://img.shields.io/github/stars/TIBCOSoftware/jasperreports?style=social&color=white)](https://github.com/TIBCOSoftware/jasperreports/stargazers)  
+  Battle-tested open-source Java reporting engine for generating pixel-perfect, paginated PDF/Excel statutory financial statements and regulatory filings.
 
+> **💡 Frameworks for building custom systems**: Combine **ERPNext / Odoo / Bigcapital** (general ledger & chart of accounts), **dbt + DuckDB / PostgreSQL** (multi-entity consolidation & FX translation), **Cube Core** (governed financial metrics layer), and **Apache Superset / Evidence** (board-ready visual financial reports) for a sovereign Custom Financial Reporting stack.
 
+---
 
-**Frameworks for building custom systems**: Combine **ERPNext / Odoo / Bigcapital** (general ledger & chart of accounts), **dbt + DuckDB / PostgreSQL** (multi-entity consolidation & FX translation), **Cube Core** (governed financial metrics layer), and **Apache Superset / Evidence** (board-ready visual financial reports) for a sovereign Custom Financial Reporting stack.
-
-
-
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
+3. Submit a Pull Request!
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Custom-Financial-Reporting&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Custom-Financial-Reporting&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Custom Financial Reporting**! If you find this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** and contribute your favorite financial reporting tools
+- 📢 **Share** it with CFOs, FP&A teams, and FinTech builders
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
+
+## ⚠️ Disclaimer
+
+This list is for informational purposes only. Pricing, features, and company metrics are subject to change; always verify details on official vendor websites or GitHub repositories.

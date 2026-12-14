@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300" role="img" aria-label="Awesome Custom Financial Reporting Banner">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1e"/>
+      <stop offset="55%" stop-color="#111b33"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="bar-grad-1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="bar-grad-2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.1"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" stroke-opacity="0.5"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="14" fill="url(#bg-grad)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#grid)"/>
+
+  <!-- Subtle Ambient Orbs (Background) -->
+  <circle cx="950" cy="70" r="110" fill="#38bdf8" opacity="0.07">
+    <animate attributeName="r" values="105;125;105" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1080" cy="230" r="95" fill="#34d399" opacity="0.06">
+    <animate attributeName="r" values="90;110;90" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Dynamic Financial Chart & Flow (Right Side Background) -->
+  <g transform="translate(820, 45)" opacity="0.85">
+    <!-- Card Frame -->
+    <rect x="0" y="0" width="330" height="210" rx="12" fill="#0f172a" fill-opacity="0.7" stroke="#334155" stroke-width="1"/>
+    <text x="18" y="26" fill="#94a3b8" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1">LIVE P&amp;L &amp; CASH FLOW</text>
+
+    <!-- Animated Bars -->
+    <rect x="28" y="130" width="24" height="55" rx="4" fill="url(#bar-grad-1)">
+      <animate attributeName="height" values="45;65;45" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="140;120;140" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="68" y="105" width="24" height="80" rx="4" fill="url(#bar-grad-2)">
+      <animate attributeName="height" values="75;95;75" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="110;90;110" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="108" y="115" width="24" height="70" rx="4" fill="url(#bar-grad-1)">
+      <animate attributeName="height" values="60;85;60" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="125;100;125" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="148" y="85" width="24" height="100" rx="4" fill="url(#bar-grad-2)">
+      <animate attributeName="height" values="90;112;90" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="95;73;95" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="188" y="95" width="24" height="90" rx="4" fill="url(#bar-grad-1)">
+      <animate attributeName="height" values="80;105;80" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="105;80;105" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="228" y="65" width="24" height="120" rx="4" fill="url(#bar-grad-2)">
+      <animate attributeName="height" values="110;130;110" dur="4.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="75;55;75" dur="4.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="268" y="55" width="24" height="130" rx="4" fill="url(#bar-grad-1)">
+      <animate attributeName="height" values="120;138;120" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="65;47;65" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Animated Trend Line -->
+    <polyline points="40,125 80,95 120,108 160,78 200,88 240,58 280,45" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+    <circle cx="280" cy="45" r="4.5" fill="#34d399">
+      <animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on Top, Never Hidden) -->
+  <g transform="translate(55, 72)">
+    <rect x="0" y="-12" width="135" height="24" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.6"/>
+    <text x="14" y="4" fill="#38bdf8" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">CURATED ECOSYSTEM</text>
+
+    <text x="0" y="56" fill="#f8fafc" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">
+      Awesome Custom Financial Reporting
+    </text>
+
+    <rect x="0" y="74" width="140" height="4" rx="2" fill="url(#accent-grad)"/>
+
+    <text x="0" y="108" fill="#cbd5e1" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">
+      SaaS Platforms &amp; Open-Source Projects for P&amp;L, Balance Sheets,
+    </text>
+    <text x="0" y="132" fill="#cbd5e1" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">
+      Multi-Entity Consolidation, FP&amp;A Variance &amp; Semantic BI Metrics
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 158)" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="115" height="28" rx="14" fill="#1e293b" stroke="#334155"/>
+      <text x="18" y="18" fill="#38bdf8">📊 P&amp;L &amp; Cash Flow</text>
+
+      <rect x="128" y="0" width="135" height="28" rx="14" fill="#1e293b" stroke="#334155"/>
+      <text x="144" y="18" fill="#34d399">🏢 Multi-Entity FP&amp;A</text>
+
+      <rect x="276" y="0" width="128" height="28" rx="14" fill="#1e293b" stroke="#334155"/>
+      <text x="292" y="18" fill="#818cf8">🔓 Open-Source BI</text>
+    </g>
+  </g>
+</svg>
