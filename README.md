@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Xero Custom Reports](https://xero.com)**  
-
-  Cloud accounting reporting engine allowing businesses and advisors to customize P&L, Balance Sheet, and Cash Flow layouts, formula rows, tracking categories, and comparative periods.
-
-
-
-- **[Fathom](https://fathomhq.com)**  
-
-  Financial analysis, management reporting, and three-way cash-flow forecasting platform transforming accounting ledger data into visual KPI scorecards and board packs.
-
-
-
-- **[Spotlight Reporting](https://spotlightreporting.com)**  
-
-  Multi-entity financial reporting, consolidation, and forecasting suite built for CFOs, accounting firms, and multi-branch organizations.
-
-
-
-- **[Syft Analytics (Acquired by Xero)](https://syftanalytics.com)**  
-
-  Interactive financial reporting, consolidation, and anomaly-detection platform turning accounting data into customizable visual statements, cash-flow insights, and benchmarks.
-
-
-
-- **[Reach Reporting](https://reachreporting.com)**  
-
-  Visual financial reporting and automated dashboard builder featuring live ledger metrics, custom formula rows, and white-labeled client management reports.
-
-
-
-- **[Datarails](https://datarails.com)**  
-
-  Excel-native FP&A and financial reporting platform automating data consolidation, variance analysis, and board-ready financial packs while preserving existing Excel models.
-
-
-
-- **[Cube](https://cubesoftware.com)**  
-
-  Spreadsheet-native FP&A platform connecting ERP and HRIS data directly to Excel and Google Sheets for multi-dimensional financial reporting and scenario modeling.
-
-
-
-- **[Microsoft Power BI](https://microsoft.com)**  
-
-  Enterprise business intelligence and interactive data modeling platform widely used by finance teams for custom DAX financial statements, waterfall charts, and ERP drill-downs.
-
-
-
-- **[Tableau (Salesforce)](https://tableau.com)**  
-
-  Visual analytics and enterprise BI platform enabling finance and executive teams to explore multi-dimensional revenue, margin, and cash-flow datasets interactively.
-
-
-
-- **[Google Looker](https://google.com)**  
-
-  Enterprise semantic modeling (LookML) and BI platform ensuring governed, consistent financial definitions (`Gross Margin`, `ARR`, `EBITDA`) across automated dashboards and reports.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google Looker](https://google.com)** | Enterprise semantic modeling (LookML) and BI platform ensuring governed, consistent financial definitions (`Gross Margin`, `ARR`, `EBITDA`) across automated dashboards and reports. | **$5,000/mo** (Standard platform) + $30–$125/user/mo; Looker Studio Pro $9/user/mo | **Free:** Looker Studio free forever (unlimited reports); Looker Cloud 90-day trial + $300 GCP credit | **~$402.8B** (Alphabet FY25 revenue; Google Cloud ~$30.7B/qtr) |
+| **[Microsoft Power BI](https://microsoft.com)** | Enterprise business intelligence and interactive data modeling platform widely used by finance teams for custom DAX financial statements, waterfall charts, and ERP drill-downs. | **$14/user/mo** (Power BI Pro); $24/user/mo (Premium Per User) | **Free forever:** Power BI Desktop & personal workspace; no cloud sharing/collaboration, local memory only | **~$331.8B** (Microsoft FY26 revenue) |
+| **[Tableau (Salesforce)](https://tableau.com)** | Visual analytics and enterprise BI platform enabling finance and executive teams to explore multi-dimensional revenue, margin, and cash-flow datasets interactively. | **$15/user/mo** (Viewer), $42/user/mo (Explorer), $75/user/mo (Creator) | **14-day free trial** (Tableau Cloud, no credit card); Tableau Public free forever (all workbooks public) | **~$41.5B** (Salesforce FY26 revenue) |
+| **[Xero Custom Reports](https://xero.com)** | Cloud accounting reporting engine allowing businesses and advisors to customize P&L, Balance Sheet, and Cash Flow layouts, formula rows, tracking categories, and comparative periods. | **$27/mo** (Early); $59/mo (Growing); $97/mo (Established) | **30-day free trial** (full access, no credit card required; read-only after expiry) | **~$2.8B** (FY26 operating revenue; ~$12B–$14B+ market cap) |
+| **[Syft Analytics (Acquired by Xero)](https://syftanalytics.com)** | Interactive financial reporting, consolidation, and anomaly-detection platform turning accounting data into customizable visual statements, cash-flow insights, and benchmarks. | **$23/mo** per entity (Standard); $47/mo (Plus); $95/mo (Advanced) | **Free forever** Basic tier; **14-day free trial** on paid plans with unlimited users | **~$2.8B** (Parent Xero FY26 revenue; acquired by Xero) |
+| **[Fathom](https://fathomhq.com)** | Financial analysis, management reporting, and three-way cash-flow forecasting platform transforming accounting ledger data into visual KPI scorecards and board packs. | **$59/mo** (Pro Starter, 1 company); $67/mo (Portfolio, 100 companies) | **14-day free trial** (full access with live accounting data or demo company, no upfront payment) | **Multi-billion £** (Parent: The Access Group; standalone private) |
+| **[Datarails](https://datarails.com)** | Excel-native FP&A and financial reporting platform automating data consolidation, variance analysis, and board-ready financial packs while preserving existing Excel models. | **~$24,000/yr** starting est. ($35K–$80K/yr typical mid-market) | **No free tier or self-serve trial** (sales-led guided demo & onboarding only) | **~$100M ARR** (~$550M valuation) |
+| **[Cube](https://cubesoftware.com)** | Spreadsheet-native FP&A platform connecting ERP and HRIS data directly to Excel and Google Sheets for multi-dimensional financial reporting and scenario modeling. | **~$12,800/yr** starting est. (~$22,100/yr median contract) | **No free tier or self-serve trial** (sales-led demo & tailored sandbox/pilot only) | **~$24M–$28M** est. ARR |
+| **[Spotlight Reporting](https://spotlightreporting.com)** | Multi-entity financial reporting, consolidation, and forecasting suite built for CFOs, accounting firms, and multi-branch organizations. | **$75/mo** (Business, 1 org); $329/mo (Advisor Basic, 10 orgs) | **14-day free trial** (full reporting/forecasting access, no credit card required) | **~$10.7M** est. annual revenue |
+| **[Reach Reporting](https://reachreporting.com)** | Visual financial reporting and automated dashboard builder featuring live ledger metrics, custom formula rows, and white-labeled client management reports. | **$149/mo** (1 connection); $290/mo (10 connections) | **Free plan** (basic limits) + **30-day free trial** (no credit card required) | **~$2.1M** est. annual revenue |
 
 
 
